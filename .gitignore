@@ -1,0 +1,14 @@
+# Build artifacts
+src-tauri/target/
+node_modules/
+dist/
+
+# Updater signing keys (NEVER commit these)
+src-tauri/.tauri-update-key
+src-tauri/.tauri-update-key.pub
+
+# Environment
+.env
+.env.local
+.env.production.local
+.claude/
