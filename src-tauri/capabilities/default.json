@@ -15,6 +15,7 @@
     "fs:allow-write-file",
     "fs:allow-write-text-file",
     "updater:default",
+    "process:default",
     {
       "identifier": "fs:scope",
       "allow": [
